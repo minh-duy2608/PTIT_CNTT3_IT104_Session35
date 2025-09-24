@@ -1,11 +1,11 @@
 import { configureStore } from "@reduxjs/toolkit";
-import counterReducer from "../features/counter/counterSlice";
-import listNumberSlice from "../features/listNumber/listNumberSlice";
-import changeThemeSlice from "../features/changeTheme/changThemeSlice";
-import changeModeSlice from "../features/changeMode/changeModeSlice";
-import changeMenuSlice from "../features/changeMenu/changeMenu";
-import ChangeLangSlice from "../features/changeLanguage/changeLang";
-import favoriteUser from "../features/favorite/favoriteSlice";
+import counterReducer from "../components/Bai1/counterSlice";
+import listNumberSlice from "../components/Bai2/listNumberSlice";
+import changeThemeSlice from "../components/Bai3/changThemeSlice";
+import changeModeSlice from "../components/Bai4/changeModeSlice";
+import changeMenuSlice from "../components/Bai5/changeMenu";
+import changeLangSlice from "../components/Bai6/languageSlice";
+import favoriteUser from "../components/Bai6/languageSlice";
 
 export const store = configureStore({
   reducer: {
@@ -14,13 +14,11 @@ export const store = configureStore({
     changeTheme: changeThemeSlice,
     changeMode: changeModeSlice,
     changeMenu: changeMenuSlice,
-    changeLang: ChangeLangSlice,
+    changeLang: changeLangSlice,
     favorite: favoriteUser,
   },
 });
 
-// dinh nghia type cho all state
 export type RootState = ReturnType<typeof store.getState>;
 
-// dinh nghia type cho dispatch
 export type AppDispath = typeof store.dispatch;
